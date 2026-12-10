@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Page Lens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <h2>Page Lens</h2>
+    <div id="error" class="error" style="display: none;">На этой странице инспектор недоступен</div>
+    
+    <div id="content" style="display: none;">
+      <div class="stats-box">
+        <div><b>Сайт:</b> <span id="hostname"></span></div>
+        <div><b>Слов:</b> <span id="wordCount"></span></div>
+        <div><b>Время чтения:</b> <span id="readingTime"></span> мин</div>
+        <div><b>Заголовков:</b> <span id="headings"></span></div>
+        <div><b>Ссылок (внешних):</b> <span id="links"></span></div>
+        <div><b>Картинок без alt:</b> <span id="imgsNoAlt"></span></div>
+      </div>
+
+      <div class="controls">
+        <button id="toggleWidget">Показать/Скрыть виджет</button>
+        <label><input type="checkbox" id="hlHeadings"> Подсветить заголовки</label>
+        <label><input type="checkbox" id="hlImages"> Подсветить img без alt</label>
+      </div>
+
+      <hr>
+      <h3>Заметки по доменам</h3>
+      <ul id="notesList"></ul>
+    </div>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
